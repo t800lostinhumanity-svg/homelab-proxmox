@@ -81,7 +81,8 @@ data/      sample CSV used by the scripts (fake users)
 - [ ] Add an OPNsense variant and compare it with pfSense
 - [ ] Back up the VMs with Proxmox Backup Server (3-2-1 rule)
 - [ ] Centralise logs and add basic intrusion detection
-- [ ] Use AI to analyse Zabbix alerts and logs
+- [x] Analyse firewall and SSH logs with AI, privacy first: see [log-sentinel](https://github.com/t800lostinhumanity-svg/log-sentinel)
+- [ ] Use AI to analyse Zabbix alerts
 
 ---
 
